@@ -1,0 +1,8 @@
+Package: com.qn.beatfade.model
+Name: BeatFade Model
+Version: 0.0.1
+Architecture: iphoneos-arm
+Description: Beat This! (final0) beat and downbeat model for BeatFade, compiled for Core ML (WIP)
+Maintainer: Qn <qnblackcat@gmail.com>
+Author: Qn <qnblackcat@gmail.com>
+Section: Tweaks
